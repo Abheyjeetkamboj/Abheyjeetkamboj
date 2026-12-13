@@ -7,17 +7,9 @@
 </p>
 
 ---
-
-### $ whoami
-
-```bash
-Name       : Abheyjeet Kamboj
-Education  : B.E. Computer Science Engineering
-University : Chitkara University
-Focus      : Full Stack Development
-Language   : Java, JavaScript, SQL
-Status     : Building real-world projects
-```
+<p align="center">
+  <img src="./assets/terminal.svg" width="100%" alt="Abheyjeet Terminal Profile"/>
+</p>
 
 ### $ cat tech-stack.txt
 

@@ -1,0 +1,63 @@
+
+<svg width="1200" height="780" viewBox="0 0 1200 780" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="780">
+      <stop stop-color="#101913"/>
+      <stop offset="1" stop-color="#080D0B"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#78C850"/>
+      <stop offset="1" stop-color="#B0E879"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="780" rx="20" fill="url(#bg)"/>
+  <rect x="2" y="2" width="1196" height="776" rx="18" stroke="#344D38" stroke-width="2"/>
+
+  <!-- Header -->
+  <rect x="2" y="2" width="1196" height="65" rx="18" fill="#151E18"/>
+  <path d="M2 65H1198" stroke="#344D38"/>
+
+  <circle cx="34" cy="34" r="8" fill="#FF625A"/>
+  <circle cx="62" cy="34" r="8" fill="#F5BF4F"/>
+  <circle cx="90" cy="34" r="8" fill="#38C96B"/>
+
+  <text x="600" y="40" fill="#9CA99D" font-size="20" text-anchor="middle" font-family="monospace">abheyjeet@fedora: ~</text>
+
+  <rect x="1000" y="18" width="165" height="32" rx="16" fill="#17251A" stroke="#4D7548"/>
+  <circle cx="1020" cy="34" r="5" fill="#79D65B"/>
+  <text x="1035" y="39" fill="#A5D88C" font-size="15" font-family="monospace">Fedora Linux</text>
+
+  <!-- Main heading -->
+  <text x="65" y="125" fill="#83D45D" font-family="monospace" font-size="19">$ whoami</text>
+
+  <text x="600" y="205" fill="url(#green)" font-family="monospace" font-size="66" font-weight="bold" letter-spacing="4" text-anchor="middle" filter="url(#glow)">ABHEYJEET KAMBOJ</text>
+
+  <text x="600" y="247" fill="#C0D1C0" font-family="monospace" font-size="25" text-anchor="middle">FULL STACK DEVELOPER | JAVA | DSA</text>
+
+  <path d="M65 280H1135" stroke="#304532"/>
+
+  <!-- Terminal body -->
+  <text x="65" y="330" fill="#91D77B" font-family="monospace" font-size="19">$ cat developer.json</text>
+
+  <text x="85" y="383" fill="#83D45D" font-family="monospace" font-size="19">{</text>
+  <text x="115" y="423" fill="#9BBE8C" font-family="monospace" font-size="19">"name": <tspan fill="#E8B77A">"Abheyjeet Kamboj"</tspan>,</text>
+  <text x="115" y="463" fill="#9BBE8C" font-family="monospace" font-size="19">"education": <tspan fill="#E8B77A">"B.E. Computer Science"</tspan>,</text>
+  <text x="115" y="503" fill="#9BBE8C" font-family="monospace" font-size="19">"university": <tspan fill="#E8B77A">"Chitkara University"</tspan>,</text>
+  <text x="115" y="543" fill="#9BBE8C" font-family="monospace" font-size="19">"focus": <tspan fill="#E8B77A">"Full Stack Development"</tspan>,</text>
+  <text x="115" y="583" fill="#9BBE8C" font-family="monospace" font-size="19">"language": <tspan fill="#E8B77A">"Java, JavaScript, SQL"</tspan>,</text>
+  <text x="115" y="623" fill="#9BBE8C" font-family="monospace" font-size="19">"interests": <tspan fill="#E8B77A">"DSA, Backend"</tspan></text>
+  <text x="85" y="663" fill="#83D45D" font-family="monospace" font-size="19">}</text>
+
+  <text x="65" y="720" fill="#83D45D" font-family="monospace" font-size="18">$ echo $STATUS</text>
+  <text x="65" y="752" fill="#A5D88C" font-family="monospace" font-size="18">Building. Learning. Improving.</text>
+
+  <rect x="220" y="703.5" width="12" height="20" fill="#83D45D" opacity="0.9"/>
+</svg>
